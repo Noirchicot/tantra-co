@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sparsha Tantra</title>
+<meta name="claude:search" content="Site vitrine d'une page pour des stages de tantra et de massage tantrique cachemirien. On y lit l'approche, le prochain stage avec dates, tarifs et cadre, une présentation du formateur et les moyens de contact, en français et en anglais. Style éditorial chaleureux : fond crème, titres serif en italique, accents terre cuite et ocre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--cream:#FAF5EB;--cream2:#F4ECDF;--sand:#E8DBC3;
+--tc:#B5563A;--tc6:#9B4730;--tc1:#F2D6C4;
+--ochre1:#F1DFB4;--ochre3:#D6A858;--ochre7:#5E4012;
+--clay3:#877264;--clay5:#5B463A;--clay7:#3A2A22;--clay8:#2B1F18;
+--b1:rgba(43,31,24,.08);--b2:rgba(43,31,24,.14);
+--disp:'Newsreader','Cormorant Garamond',Georgia,serif;--text:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px;background:var(--cream)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--cream);color:var(--clay8);font:16px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--tc);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--tc6)}
+:focus-visible{outline:2px solid #C57353;outline-offset:2px;border-radius:4px}
+p{margin:0 0 1em;max-width:64ch}
+h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0;text-wrap:balance}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--tc6);display:block;margin-bottom:16px}
+.h2{font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-.01em;margin-bottom:20px}
+.it{font-style:italic;color:var(--tc6)}
+.lead{font-size:19px;color:var(--clay5);max-width:640px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(16px,4vw)}
+.sec{padding-block:clamp(56px,8vw,96px)}
+
+header{background:var(--cream);border-bottom:1px solid var(--b1)}
+header .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding-block:clamp(28px,4vw,44px) 16px;text-align:center}
+.logo{font-family:var(--disp);font-style:italic;font-size:clamp(44px,7vw,72px);color:var(--tc);text-decoration:none;line-height:1;letter-spacing:-.015em;white-space:nowrap}
+header .lang{position:absolute;top:16px;right:max(16px,4vw)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 30px;padding-top:12px;border-top:1px solid var(--b1)}
+nav a{font-size:15px;font-weight:500;color:var(--clay7);text-decoration:none;padding:8px 0}
+nav a:hover{color:var(--tc6)}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;font:500 15px/1 var(--text);padding:0 24px;border-radius:8px;border:1px solid transparent;text-decoration:none;letter-spacing:.01em;transition:background .2s}
+.btn.p{background:var(--tc);color:var(--cream)}
+.btn.p:hover{background:var(--tc6);color:var(--cream)}
+.btn.s{background:var(--cream2);color:var(--clay7);border-color:var(--b2)}
+.btn.s:hover{background:var(--sand);color:var(--clay7)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center;padding-block:clamp(40px,6vw,80px) 56px}
+.hero h1{font-style:italic;font-size:clamp(44px,6vw,80px);line-height:1.04;letter-spacing:-.015em;margin-bottom:24px}
+.hero .lead{margin-bottom:28px}
+.visual{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--sand);box-shadow:0 14px 32px rgba(43,31,24,.12),0 2px 6px rgba(43,31,24,.06)}
+.visual img{width:100%;height:100%;object-fit:cover}
+
+.hero{display:block;padding-block:clamp(24px,4vw,40px) 48px}
+.banner{border-radius:14px;overflow:hidden;background:var(--clay8);margin-bottom:36px;box-shadow:0 14px 32px rgba(43,31,24,.12),0 2px 6px rgba(43,31,24,.06)}
+.banner img{width:100%;aspect-ratio:2842/1891;max-height:80vh;object-fit:cover;object-position:center 60%}
+.htxt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+.hero h1{margin-bottom:0}
+.side{display:grid;gap:24px}
+.side .visual{aspect-ratio:1205/1306}
+.card{position:static!important}
+.callout{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;padding:24px 32px;border:1px solid var(--b2);border-radius:14px;background:var(--cream2)}
+.date{display:flex;flex-direction:column;align-items:center;padding-right:28px;border-right:1px solid var(--b1)}
+.date .d{font-family:var(--disp);font-style:italic;font-size:44px;line-height:1;color:var(--tc)}
+.date .m{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--clay5);margin-top:6px}
+.lng{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;font-weight:600;color:var(--ochre7);background:var(--ochre1);padding:4px 10px;border-radius:4px}
+.lng svg{flex:none}
+.callout h3{font-size:23px;line-height:1.2}
+.meta{font-size:14px;color:var(--clay5);margin-top:4px}
+
+.sparsha{font-family:var(--disp);font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.3;color:var(--clay7);max-width:30ch}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 40px;margin-top:48px;border-top:1px solid var(--b2)}
+.pillars div{padding:24px 0 20px;border-bottom:1px solid var(--b1)}
+.pillars h3{font-size:26px;font-style:italic;color:var(--tc);margin-bottom:8px}
+.pillars p{font-size:15px;color:var(--clay5);margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+
+.stage{background:var(--cream2);border-block:1px solid var(--b1)}
+.stage h3{font-size:24px;line-height:1.25;margin:28px 0 10px}
+.stage ul{margin:0 0 1em;padding:0;list-style:none}
+.stage li{padding-left:22px;position:relative;margin-bottom:8px;color:var(--clay7)}
+.stage li::before{content:"◦";position:absolute;left:2px;color:var(--tc)}
+.quote{font-family:var(--disp);font-style:italic;font-size:clamp(24px,2.6vw,34px);line-height:1.3;color:var(--clay7);margin-bottom:24px;max-width:none}
+.card{background:var(--cream);border:1px solid var(--b2);border-radius:14px;padding:clamp(24px,3vw,36px);box-shadow:0 4px 12px rgba(43,31,24,.06);position:sticky;top:96px}
+.card h3{margin-top:0}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--b1)}
+.row:last-of-type{border-bottom:0}
+.row span{font-size:15px;color:var(--clay5)}
+.row strong{font-family:var(--disp);font-weight:400;font-size:30px;color:var(--clay8);white-space:nowrap}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:4px;background:var(--ochre1);color:var(--ochre7);margin-bottom:6px}
+.card .btn{width:100%;justify-content:center;margin-top:20px}
+.small{font-size:14px;color:var(--clay3);margin-top:14px}
+
+.qui{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:center}
+.fh{font-size:24px;margin:32px 0 4px}
+.parcours{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--b2)}
+.parcours li{display:grid;padding:14px 0;border-bottom:1px solid var(--b1)}
+.parcours b{font-family:var(--disp);font-weight:400;font-size:20px}
+.parcours span{font-size:14px;color:var(--clay5)}
+
+.dark{background:var(--clay8);color:var(--cream)}
+.dark .eyebrow{color:var(--ochre3)}
+.dark .h2{color:var(--cream)}
+.dark .it{color:var(--ochre3)}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:32px}
+.way{display:block;border:1px solid rgba(250,245,235,.18);border-radius:14px;padding:24px;color:var(--cream);text-decoration:none;transition:background .2s}
+.way:hover{background:rgba(250,245,235,.06);color:var(--cream)}
+.way .k{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,245,235,.55);margin-bottom:8px}
+.way .v{font-family:var(--disp);font-style:italic;font-size:24px;overflow-wrap:anywhere}
+footer{background:var(--clay8);color:rgba(250,245,235,.55);font-size:13px;border-top:1px solid rgba(250,245,235,.1)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding-block:28px 40px}
+footer a{color:var(--cream)}
+.wm{font-family:var(--disp);font-style:italic;font-size:30px;color:var(--cream);line-height:1}
+
+.en{display:none}
+:root[data-lang=en] .en{display:block}:root[data-lang=en] nav.en{display:flex}:root[data-lang=en] .fr{display:none}
+.lang{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--b2);border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.08em}
+.lang button{border:0;background:none;font:inherit;letter-spacing:inherit;color:var(--clay5);padding:0 12px;min-height:34px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--clay8);color:var(--cream)}
+@media(max-width:860px){
+.htxt,.two,.qui{grid-template-columns:minmax(0,1fr)}
+.side{position:static}.side .visual{max-width:420px}
+.qui .visual{max-width:380px}
+.card{position:static}
+.callout{grid-template-columns:auto minmax(0,1fr);padding:20px}
+.callout .btn{grid-column:1/-1;justify-content:center}
+}
+@media(max-width:600px){nav{gap:2px 18px}header .lang{position:static;order:-1}.date{padding-right:18px}.date .d{font-size:36px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#">Sparsha Tantra</a>
+<nav class="fr">
+<a href="#approche">L'approche</a>
+<a href="#stage">Stages</a>
+<a href="#qui">Qui suis-je</a>
+<a href="#contact">Contact</a>
+</nav>
+<nav class="en">
+<a href="#approach">Approach</a>
+<a href="#course">Workshops</a>
+<a href="#about">About</a>
+<a href="#contact-en">Contact</a>
+</nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button id="b-fr" data-l="fr">FR</button><button id="b-en" data-l="en">EN</button></div>
+</div>
+</header>
+
+<div class="fr">
+<main>
+<section class="wrap hero">
+<div class="banner"><img src="accueil-v3.jpg" alt="Deux personnes reliées par des voiles, mains tendues l'une vers l'autre"></div>
+<div class="htxt">
+<div>
+<span class="eyebrow">Tantra · Massage tantrique cachemirien</span>
+<h1>L'art de la présence dans le toucher</h1>
+</div>
+<div>
+<p class="lead">Des stages pour ralentir, respirer et habiter pleinement son corps. Le toucher devient une méditation en mouvement, dans un cadre sécurisant, bienveillant et respectueux. En Île-de-France et en Suisse.</p>
+<div class="cta">
+<a class="btn p" href="#contact">Je m'inscris</a>
+<a class="btn s" href="#stage">Le prochain stage →</a>
+</div>
+</div>
+</div>
+</section>
+
+<div class="wrap">
+<div class="callout">
+<div class="date"><span class="d">20–21</span><span class="m">Févr. 2027</span></div>
+<div>
+<h3>Stage de massage tantrique &amp; cachemirien</h3>
+<div class="meta">Samedi et dimanche · Borex (Nyon), Suisse · avec Kamala</div>
+<span class="lng"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>Stage en français · traduction en anglais sur demande</span>
+</div>
+<a class="btn p" href="#stage">Découvrir</a>
+</div>
+</div>
+
+<section class="wrap sec" id="approche">
+<div class="two">
+<div>
+<span class="eyebrow">L'approche</span>
+<h2 class="h2">Sparsha, <span class="it">le toucher</span></h2>
+<p class="sparsha">En sanskrit, sparsha désigne le toucher. Un toucher libre de tout objectif, au-delà des attentes et de la performance.</p>
+</div>
+<div>
+<p class="lead">Dans cette qualité de présence, le toucher peut éveiller la vitalité du corps et inviter à ressentir l'énergie de vie qui nous traverse.</p>
+<p>Il ne s'agit ni d'un massage sexuel, ni d'un massage thérapeutique, mais d'une expérience de connexion et de conscience, avec soi-même et avec l'autre.</p>
+</div>
+</div>
+<div class="pillars">
+<div><h3>Lenteur</h3><p>Ralentir pour ressentir, et laisser le geste devenir méditation.</p></div>
+<div><h3>Souffle</h3><p>Respirer ensemble, se synchroniser, laisser circuler.</p></div>
+<div><h3>Présence</h3><p>L'écoute, le regard, le lâcher-prise : être pleinement là.</p></div>
+<div><h3>Consentement</h3><p>Des limites claires, exprimées et respectées.</p></div>
+</div>
+</section>
+
+<section class="stage sec" id="stage">
+<div class="wrap two">
+<div>
+<span class="eyebrow">Prochain stage · 20 et 21 février 2027</span>
+<h2 class="h2">Stage de massage tantrique &amp; cachemirien</h2>
+<p class="meta" style="margin-bottom:28px">Borex (Nyon), Suisse · co-animé avec <a href="https://www.kamala-tantra.ch/stage-massage-tantrique">Kamala</a></p>
+<p style="margin:-16px 0 28px"><span class="lng"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>Stage en français · traduction en anglais sur demande</span></p>
+<p class="quote">Et si la lenteur et la présence ouvraient un nouvel espace de rencontre, avec soi-même et avec l'autre ?</p>
+<p>Ce stage propose de découvrir les bases du massage tantrique et cachemirien et d'approfondir la pratique du toucher conscient, dans un espace sécurisant, bienveillant et respectueux.</p>
+<p>Une invitation à habiter pleinement son corps et à découvrir une autre manière d'être en contact, à travers la présence, l'écoute, la lenteur, le souffle, le regard et le lâcher-prise.</p>
+<h3>Le cadre</h3>
+<p>Confidentialité, consentement explicite, respect des limites, non-jugement et bienveillance constituent le socle de ce stage.</p>
+<h3>Pour qui ?</h3>
+<ul>
+<li>Ouvert à toutes et tous. Aucune expérience préalable n'est nécessaire : seules l'envie d'y participer et l'engagement à respecter le cadre de sécurité et de consentement sont demandés.</li>
+<li>Inscription possible seul·e ou à deux.</li>
+<li>La langue du stage est toujours indiquée. Lorsqu'il est donné en français, une traduction en anglais est proposée sur demande : précise-le à l'inscription.</li>
+</ul>
+</div>
+<aside class="side">
+<div class="visual"><img src="mains-hd.jpg" alt="Deux mains ouvertes parmi des fleurs de cerisier"></div>
+<div class="card">
+<h3>Tarifs</h3>
+<div class="row"><span><b class="tag">Early bird</b><br>Jusqu'au 20 janvier 2027</span><strong>290 CHF</strong></div>
+<div class="row"><span>Tarif normal<br>Dès le 21 janvier 2027</span><strong>320 CHF</strong></div>
+<div class="row"><span>En duo ou en couple<br>Par personne</span><strong>290 CHF</strong></div>
+<a class="btn p" href="#contact">Je m'inscris</a>
+<p class="small">Présentation complète du stage sur le site de Kamala : <a href="https://www.kamala-tantra.ch/stage-massage-tantrique">kamala-tantra.ch</a></p>
+</div>
+</aside>
+</div>
+</section>
+
+<section class="wrap sec" id="qui">
+<div class="qui">
+<div class="visual"><img src="bhakti.jpg" alt="Portrait de Bhakti, souriant, devant un feuillage"></div>
+<div>
+<span class="eyebrow">Qui suis-je</span>
+<h2 class="h2">Bhakti, <span class="it">l'amour qui se donne</span></h2>
+<p class="lead">Bhakti est le nom que m'a donné Margot Anand, fondatrice du SkyDancing Tantra. En sanskrit, il signifie la dévotion, l'amour qui se donne avec le cœur.</p>
+<p>Thérapeute manuel, j'anime des stages de tantra et de massage tantrique cachemirien en Île-de-France et en Suisse.</p>
+<h3 class="fh">Mes formations</h3>
+<p class="meta" style="margin:0">Parmi les cursus que j'ai suivis, ceux que je suis le plus fier de citer :</p>
+<ul class="parcours">
+<li><b>Cursus TEL, Training for Ecstasy &amp; Love</b><span>SkyDancing Tantra, cursus de tantra</span></li>
+<li><b>Formation d'enseignants SkyDancing Tantra</b><span>Cursus de formation des enseignants, en cours de finalisation</span></li>
+<li><b>Cursus de massage tantrique avec Joëlle Charles</b><span>Tantr'Âme et Corps</span></li>
+<li><b>Cursus de massage tantrique avec Jacques Ferber</b><span>Tantra Intégral</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="dark sec" id="contact">
+<div class="wrap">
+<span class="eyebrow">Informations et inscriptions</span>
+<h2 class="h2">Envie d'en parler ? <span class="it">Je te rappelle.</span></h2>
+<p class="lead" style="color:rgba(250,245,235,.78)">Écris-moi sur Instagram ou par e-mail, en indiquant le stage qui t'intéresse et un numéro où te joindre. Je te rappelle pour en parler ensemble.</p>
+<div class="ways">
+<a class="way" href="https://www.instagram.com/bhakti.sparsha/"><div class="k">Instagram</div><div class="v">@bhakti.sparsha</div></a>
+<a class="way" href="mailto:bhakti.sparsha@gmail.com"><div class="k">E-mail</div><div class="v">bhakti.sparsha@gmail.com</div></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="wm">Sparsha Tantra</span>
+<span>Stages de tantra et de massage tantrique cachemirien · Île-de-France · Suisse<br>En partenariat avec <a href="https://www.kamala-tantra.ch">Kamala Tantra</a></span>
+</div>
+</footer>
+</div>
+
+<div class="en">
+<main>
+<section class="wrap hero">
+<div class="banner"><img src="accueil-v3.jpg" alt="Two people linked by flowing fabric, reaching toward each other"></div>
+<div class="htxt">
+<div>
+<span class="eyebrow">Tantra · Tantric &amp; Kashmiri massage</span>
+<h1>The art of presence in touch</h1>
+</div>
+<div>
+<p class="lead">Workshops to slow down, breathe and fully inhabit your body. Touch becomes a meditation in motion, within a safe, caring and respectful setting. In the Paris region and in Switzerland.</p>
+<div class="cta">
+<a class="btn p" href="#contact-en">Register</a>
+<a class="btn s" href="#course">Next workshop →</a>
+</div>
+</div>
+</div>
+</section>
+
+<div class="wrap">
+<div class="callout">
+<div class="date"><span class="d">20–21</span><span class="m">Feb 2027</span></div>
+<div>
+<h3>Tantric &amp; Kashmiri massage workshop</h3>
+<div class="meta">Saturday and Sunday · Borex (near Nyon), Switzerland · with Kamala</div>
+<span class="lng"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>Taught in French · English translation on request</span>
+</div>
+<a class="btn p" href="#course">Discover</a>
+</div>
+</div>
+
+<section class="wrap sec" id="approach">
+<div class="two">
+<div>
+<span class="eyebrow">The approach</span>
+<h2 class="h2">Sparsha, <span class="it">touch</span></h2>
+<p class="sparsha">In Sanskrit, sparsha means touch. A touch free of any goal, beyond expectation and performance.</p>
+</div>
+<div>
+<p class="lead">In this quality of presence, touch can awaken the body's vitality and invite you to feel the life energy that flows through you.</p>
+<p>This is neither a sexual massage nor a therapeutic massage, but an experience of connection and awareness, with yourself and with another.</p>
+</div>
+</div>
+<div class="pillars">
+<div><h3>Slowness</h3><p>Slowing down to feel, and letting each gesture become meditation.</p></div>
+<div><h3>Breath</h3><p>Breathing together, attuning, letting it flow.</p></div>
+<div><h3>Presence</h3><p>Listening, gaze, letting go: being fully here.</p></div>
+<div><h3>Consent</h3><p>Clear boundaries, spoken and respected.</p></div>
+</div>
+</section>
+
+<section class="stage sec" id="course">
+<div class="wrap two">
+<div>
+<span class="eyebrow">Next workshop · 20 and 21 February 2027</span>
+<h2 class="h2">Tantric &amp; Kashmiri massage workshop</h2>
+<p class="meta" style="margin-bottom:28px">Borex (near Nyon), Switzerland · co-led with <a href="https://www.kamala-tantra.ch/stage-massage-tantrique">Kamala</a></p>
+<p style="margin:-16px 0 28px"><span class="lng"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>Taught in French · English translation on request</span></p>
+<p class="quote">What if slowness and presence opened a new space for meeting, with yourself and with another?</p>
+<p>This workshop introduces the foundations of Tantric and Kashmiri massage and deepens the practice of conscious touch, in a safe, caring and respectful space.</p>
+<p>An invitation to fully inhabit your body and discover another way of being in contact, through presence, listening, slowness, breath, gaze and letting go.</p>
+<h3>The framework</h3>
+<p>Confidentiality, explicit consent, respect for boundaries, non-judgement and kindness are the foundation of this workshop.</p>
+<h3>Who is it for?</h3>
+<ul>
+<li>Open to everyone. No previous experience is needed: all we ask is the wish to take part and a commitment to respect the safety and consent framework.</li>
+<li>You can register on your own or as a pair.</li>
+<li>The language of each workshop is always stated. When it is taught in French, English translation is available on request: just mention it when you register.</li>
+</ul>
+</div>
+<aside class="side">
+<div class="visual"><img src="mains-hd.jpg" alt="Two open hands among cherry blossoms"></div>
+<div class="card">
+<h3>Prices</h3>
+<div class="row"><span><b class="tag">Early bird</b><br>Until 20 January 2027</span><strong>290 CHF</strong></div>
+<div class="row"><span>Standard price<br>From 21 January 2027</span><strong>320 CHF</strong></div>
+<div class="row"><span>As a pair or couple<br>Per person</span><strong>290 CHF</strong></div>
+<a class="btn p" href="#contact-en">Register</a>
+<p class="small">Full workshop description (in French) on Kamala's website: <a href="https://www.kamala-tantra.ch/stage-massage-tantrique">kamala-tantra.ch</a></p>
+</div>
+</aside>
+</div>
+</section>
+
+<section class="wrap sec" id="about">
+<div class="qui">
+<div class="visual"><img src="bhakti.jpg" alt="Portrait of Bhakti, smiling, in front of foliage"></div>
+<div>
+<span class="eyebrow">About me</span>
+<h2 class="h2">Bhakti, <span class="it">love given from the heart</span></h2>
+<p class="lead">Bhakti is the name given to me by Margot Anand, founder of SkyDancing Tantra. In Sanskrit, it means devotion: love given from the heart.</p>
+<p>A manual therapist, I lead Tantra and Tantric Kashmiri massage workshops in the Paris region and in Switzerland.</p>
+<h3 class="fh">My training</h3>
+<p class="meta" style="margin:0">Among the programmes I have completed, these are the ones I am proudest to mention:</p>
+<ul class="parcours">
+<li><b>TEL programme, Training for Ecstasy &amp; Love</b><span>SkyDancing Tantra, Tantra programme</span></li>
+<li><b>SkyDancing Tantra Teacher Training</b><span>Teacher training programme, nearing completion</span></li>
+<li><b>Tantric massage programme with Joëlle Charles</b><span>Tantr'Âme et Corps</span></li>
+<li><b>Tantric massage programme with Jacques Ferber</b><span>Tantra Intégral</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="dark sec" id="contact-en">
+<div class="wrap">
+<span class="eyebrow">Information and registration</span>
+<h2 class="h2">Would you like to talk? <span class="it">I'll call you back.</span></h2>
+<p class="lead" style="color:rgba(250,245,235,.78)">Send me a message on Instagram or by email, mentioning the workshop you are interested in and a number where I can reach you. I'll call you back so we can talk it through.</p>
+<div class="ways">
+<a class="way" href="https://www.instagram.com/bhakti.sparsha/"><div class="k">Instagram</div><div class="v">@bhakti.sparsha</div></a>
+<a class="way" href="mailto:bhakti.sparsha@gmail.com"><div class="k">Email</div><div class="v">bhakti.sparsha@gmail.com</div></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="wm">Sparsha Tantra</span>
+<span>Tantra and Tantric Kashmiri massage workshops · Paris region · Switzerland<br>In partnership with <a href="https://www.kamala-tantra.ch">Kamala Tantra</a></span>
+</div>
+</footer>
+</div>
+
+<script>{
+const r=document.documentElement,bs=[...document.querySelectorAll('.lang button')];
+const set=l=>{r.dataset.lang=l;r.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('lang',l)}catch(e){}};
+bs.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.l);scrollTo(0,0)}));
+let l='fr';try{l=localStorage.getItem('lang')||l}catch(e){}
+if(/^#(en|approach|course|about|contact-en)$/.test(location.hash))l='en';
+set(l);
+}</script>
+</body>
+</html>
